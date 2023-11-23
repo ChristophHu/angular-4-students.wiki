@@ -1,5 +1,3 @@
-# Projektstruktur
-
 ## Neues Projekt
 
 ```typescript
